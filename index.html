@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bank SMS UI</title>
+
+  <!-- Font Awesome for back arrow -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #0d0d0d;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* .container {
+      max-width: 500px;
+      width: 100%;
+      padding: 0 15px;
+      padding-bottom: 70px; 
+    } */
+     .container {
+  max-width: 500px;
+  width: 100%;
+  padding: 80px 15px 70px; /* top: 80px, bottom: 70px */
+}
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px;
+      border-bottom: 1px solid #222;
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 500px;
+      background-color: #0d0d0d;
+      z-index: 10;
+    }
+    .menu-icon {
+  margin-left: auto;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+    .back-arrow {
+      font-size: 18px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .avatar img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .title {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+   
+     .date-time {
+  font-size: 13px;
+  color: #aaa;
+  margin: 24px 0 6px; /* moderate top space before message */
+}
+
+.sms {
+  background-color: #1e1e1e;
+  padding: 14px;
+  border-radius: 12px;
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 10px; /* comfortable spacing after message */
+}
+
+    .sms a {
+      /* color: #6ec6ff; */
+      color: white;
+      text-decoration: underline;
+    }
+
+    .sms strong {
+      text-decoration: underline;
+    }
+
+    
+     .footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0d0d0d;
+  padding: 10px 15px;
+  font-size: 13px;
+  color: #aaa;
+  border-top: 1px solid #222;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+    .footer a {
+      color: #6ec6ff;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .sms {
+        font-size: 14px;
+      }
+      .title {
+        font-size: 16px;
+      }
+      .menu-icon {
+    margin-left: 190px;
+  }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+  <i class="fa-solid fa-arrow-left back-arrow"></i>
+  <div class="avatar">
+    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Profile Icon" />
+  </div>
+  <div class="title">JX-UNIONB-S</div>
+  <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+</div>
+
+    <!-- SMS Cards -->
+    <div class="date-time">Thursday 8 May • 6:14 pm</div>
+    <div class="sms">
+      Your SB A/c *0674 Debited for Rs.1000.00 on 
+      <strong>08-05-2025 18:04:26</strong> by ATM Avl Bal Rs.56.25. 
+      If not you, Call <a href="tel:1800222243">1800222243</a><br>
+      -Union Bank of India
+    </div>
+
+    <div class="date-time">Monday 23 Jun • 10:21 pm</div>
+    <div class="sms">
+      357438-OTP to link accounts with the account aggregator. 
+      If this is not initiated by you, please reach out to the customer care 
+      <a href="tel:1800222244">1800222244</a><br>
+      -Union Bank of India
+    </div>
+
+    <div class="date-time">Thursday 26 Jun • 1:14 pm</div>
+    <div class="sms">
+      Your SB A/c *0674 Debited for Rs.1000.00 on 
+      <strong>26-06-2025 13:14:26</strong> by ATM Avl Bal Rs.556.25. 
+      If not you, Call <a href="tel:1800222243">1800222243</a><br>
+      -Union Bank of India
+    </div>
+
+    <div class="date-time">03 Aug • 12:18 pm</div>
+    <div class="sms">
+      Your SB A/c *0674 Debited for Rs.4447.00 on 
+      <strong>03-08-2025 12:18:36</strong> by Transfer Avl Bal Rs.127.33. 
+      If not you, Call <a href="tel:1800222243">1800222243</a><br>
+      -Union Bank of India
+    </div>
+  </div>
+
+  <!-- Fixed Footer -->
+  <div class="footer">
+    Can't reply to this short code. <a href="#">Learn more</a>
+  </div>
+</body>
+</html>
